@@ -1,5 +1,51 @@
 # Changelog
 
+## 1.0.0 (2026-04-04)
+
+
+### Features
+
+* Add proxy health error message to prevent hang ([#52](https://github.com/hholst80/opencode-with-claude/issues/52)) ([765e7a3](https://github.com/hholst80/opencode-with-claude/commit/765e7a3a3cece2b033da9cb8c41f4e7f1c08630a))
+* add session tracking headers via chat.headers hook ([#48](https://github.com/hholst80/opencode-with-claude/issues/48)) ([d023366](https://github.com/hholst80/opencode-with-claude/commit/d0233668fd8c326b97f32e5cecef7736dabf3db2))
+* Add workflow dispatch ([669e845](https://github.com/hholst80/opencode-with-claude/commit/669e845359be06684a73373340bd7805e1bf610b))
+* dependency updates ([c007874](https://github.com/hholst80/opencode-with-claude/commit/c007874527521c26491aa582b76979d28e91d2fa))
+* publish.yml ([#18](https://github.com/hholst80/opencode-with-claude/issues/18)) ([b87bb0a](https://github.com/hholst80/opencode-with-claude/commit/b87bb0a15ea7247d221e0c723a837b9a149dfe1a))
+* restructure repo as OpenCode plugin (opencode-claude-proxy) ([1a945c0](https://github.com/hholst80/opencode-with-claude/commit/1a945c021c28b863b2e89994b4ca7f0815db39ce))
+
+
+### Bug Fixes
+
+* add optional chaining for provider info access in chat.params ([#57](https://github.com/hholst80/opencode-with-claude/issues/57)) ([7c224a3](https://github.com/hholst80/opencode-with-claude/commit/7c224a361481199844e6526e86beff57aa83c494))
+* align box-drawing borders in installer output ([aad8004](https://github.com/hholst80/opencode-with-claude/commit/aad800442830adfc91ce2701d17ffa967c20dad7))
+* align box-drawing characters in installer output ([bb52879](https://github.com/hholst80/opencode-with-claude/commit/bb52879603f807ab82b64cf8ed97089855508b1b))
+* bump @rynfar/meridian to 1.26.6 ([#77](https://github.com/hholst80/opencode-with-claude/issues/77)) ([de5d904](https://github.com/hholst80/opencode-with-claude/commit/de5d9040a21cb64b3c45773bbabe4ec826a67f4b))
+* bump core proxy version ([#46](https://github.com/hholst80/opencode-with-claude/issues/46)) ([d72d191](https://github.com/hholst80/opencode-with-claude/commit/d72d191cc2e83951f0af22280d929212d3258620))
+* bump opencode-claude-max-proxy to 1.13.0 ([#10](https://github.com/hholst80/opencode-with-claude/issues/10)) ([254076c](https://github.com/hholst80/opencode-with-claude/commit/254076c5f9fd65555a8295d00235be3ca8d2e9a7))
+* bun.lock ([49159bb](https://github.com/hholst80/opencode-with-claude/commit/49159bbc56877e1265a1aeaf549bbde1969ae034))
+* bun.lock ([d4455ce](https://github.com/hholst80/opencode-with-claude/commit/d4455ce1f1367658e36716973cd4b7e4c3c26732))
+* clean up readme and remove the docker/oc files ([#41](https://github.com/hholst80/opencode-with-claude/issues/41)) ([560d04a](https://github.com/hholst80/opencode-with-claude/commit/560d04a346d22f133b456c7c6600cc6e73c83f8d))
+* force update to v1.0.3 ([#24](https://github.com/hholst80/opencode-with-claude/issues/24)) ([e34d5bb](https://github.com/hholst80/opencode-with-claude/commit/e34d5bba34ef2fdd253d61b50e95686c20c1da63))
+* formatting in package.json license field ([#30](https://github.com/hholst80/opencode-with-claude/issues/30)) ([cf92480](https://github.com/hholst80/opencode-with-claude/commit/cf92480433d0c307a36133d9a2406a0a3b88eb66))
+* migrate to @rynfar/meridian and handle null server.address() ([#62](https://github.com/hholst80/opencode-with-claude/issues/62)) ([965255e](https://github.com/hholst80/opencode-with-claude/commit/965255e20a9f5c7a49115d4dbb953fe046b90d02))
+* minify bundle & build ([#38](https://github.com/hholst80/opencode-with-claude/issues/38)) ([07c8c24](https://github.com/hholst80/opencode-with-claude/commit/07c8c24053f51febf0c7cce6364c97141d8c2798))
+* patch meridian bypassPermissions causing exit code 1 ([#67](https://github.com/hholst80/opencode-with-claude/issues/67)) ([0fffbf6](https://github.com/hholst80/opencode-with-claude/commit/0fffbf61ad116d51c1b453c9a799b1aa18fc1a3a))
+* patch meridian SDK Bun detection to force node executable ([#74](https://github.com/hholst80/opencode-with-claude/issues/74)) ([6ca1167](https://github.com/hholst80/opencode-with-claude/commit/6ca1167d2bef995781b364e8bb2a667fd40336b2))
+* publish.yml ([#20](https://github.com/hholst80/opencode-with-claude/issues/20)) ([dd5f1d4](https://github.com/hholst80/opencode-with-claude/commit/dd5f1d4171271edb5e76a096a8b968bf12b7400b))
+* Refactor GitHub Actions workflow for releases ([#22](https://github.com/hholst80/opencode-with-claude/issues/22)) ([3cf48de](https://github.com/hholst80/opencode-with-claude/commit/3cf48de431d4e86ecfd6e771a214cd54cbf376df))
+* remove node dependence ([c99d9ea](https://github.com/hholst80/opencode-with-claude/commit/c99d9ea263c2ad7143476908130b430a09829656))
+* semantic release ([e86e906](https://github.com/hholst80/opencode-with-claude/commit/e86e90675b2a44fab31d149284260519680f4dc6))
+* semantic release ([59fd258](https://github.com/hholst80/opencode-with-claude/commit/59fd2588147d1152c4be088e030621d63169b089))
+* Update opencode-claude-max-proxy to version 1.17.0 ([#35](https://github.com/hholst80/opencode-with-claude/issues/35)) ([ab6b0d4](https://github.com/hholst80/opencode-with-claude/commit/ab6b0d438d785e90db596d237fad5ccf770b5d3b))
+* Update package.json ([#54](https://github.com/hholst80/opencode-with-claude/issues/54)) ([b8dde5f](https://github.com/hholst80/opencode-with-claude/commit/b8dde5f0f0ce6acff88843d44b0c735f096bc626))
+* Update package.json with new fields and cleaned up scripts ([#29](https://github.com/hholst80/opencode-with-claude/issues/29)) ([7d59cbd](https://github.com/hholst80/opencode-with-claude/commit/7d59cbd7126ea5e35ab5aa4c54339880311d60e6))
+* update proxy dependency to fix upstream issue with bun request ([#44](https://github.com/hholst80/opencode-with-claude/issues/44)) ([4d00f35](https://github.com/hholst80/opencode-with-claude/commit/4d00f35d18f523b26e64bf7b379813fbe91d6e6d))
+* Update publish.yml ([#19](https://github.com/hholst80/opencode-with-claude/issues/19)) ([d4954f6](https://github.com/hholst80/opencode-with-claude/commit/d4954f6885594f7e2b68ee8ffeae53205f57dea8))
+* upgrade meridian to 1.23.1 and handle async EADDRINUSE properly ([#70](https://github.com/hholst80/opencode-with-claude/issues/70)) ([ddc477c](https://github.com/hholst80/opencode-with-claude/commit/ddc477cf384cf3cda634441caae0761d63751d03))
+* upgrade meridian to 1.24.1 and remove obsolete patch ([#72](https://github.com/hholst80/opencode-with-claude/issues/72)) ([42e998b](https://github.com/hholst80/opencode-with-claude/commit/42e998bb41e227e96e19e16986dd983630712b65))
+* use bun instead of npm in release workflow ([#27](https://github.com/hholst80/opencode-with-claude/issues/27)) ([9080992](https://github.com/hholst80/opencode-with-claude/commit/90809929aa16102c498d6513e72c3e397effbd3c))
+* use default GITHUB_TOKEN for release-please ([#23](https://github.com/hholst80/opencode-with-claude/issues/23)) ([ecdbc3c](https://github.com/hholst80/opencode-with-claude/commit/ecdbc3c9930b4d4fb4c6b6ee66b8d2bccb3ad973))
+* Windows compatibility, code cleanup, and module extraction ([#16](https://github.com/hholst80/opencode-with-claude/issues/16)) ([e544b28](https://github.com/hholst80/opencode-with-claude/commit/e544b28c2264196ba460058b5d459e8cb7db5471))
+
 ## [1.3.8](https://github.com/ianjwhite99/opencode-with-claude/compare/v1.3.7...v1.3.8) (2026-04-04)
 
 
